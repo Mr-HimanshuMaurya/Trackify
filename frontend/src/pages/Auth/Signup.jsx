@@ -7,7 +7,7 @@ import ProfilePhotoSelector from '../../components/inputs/ProfilePhotoSelector.j
 import axios from 'axios'
 import axiosInstance from '../../utils/axiosinstance.js'
 import { API_PATHS } from '../../utils/apiPath.js'
-import { UserContext } from '../../context/forUserContext.jsx'
+import { UserContext } from '../../context/userContext.jsx'
 import uploadImage from '../../utils/uploadImage.js'
 
 export default function Signup() {

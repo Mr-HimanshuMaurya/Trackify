@@ -5,7 +5,7 @@ import Input from '../../components/inputs/input.jsx';
 import { validateEmail } from '../../utils/helper.js';
 import axiosInstance from '../../utils/axiosinstance.js';
 import { API_PATHS } from '../../utils/apiPath.js';
-import { UserContext } from '../../context/forUserContext.jsx';
+import { UserContext } from '../../context/userContext.jsx';
 
 export default function Login() {
   const [email, setEmail] = useState('');
