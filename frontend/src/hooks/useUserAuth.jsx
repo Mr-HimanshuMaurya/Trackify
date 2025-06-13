@@ -1,9 +1,5 @@
 import { useContext, useEffect } from "react"
-<<<<<<< HEAD
 import { UserContext } from "../context/userContext.jsx";
-=======
-import { UserContext } from "../context/userContext"
->>>>>>> 54868b6aa1f4341c8d250dcb96b473ec20f07add
 import { useNavigate } from "react-router-dom";
 import axiosInstance from "../utils/axiosinstance.js"
 import { API_PATHS } from "../utils/apiPath.js";

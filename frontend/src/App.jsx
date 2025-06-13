@@ -11,11 +11,7 @@ import SignUp from "./pages/Auth/Signup.jsx"
 import Home from "./pages/Dashboard/Home.jsx"
 import Income from "./pages/Dashboard/Income.jsx"
 import Expense from "./pages/Dashboard/Expense.jsx"
-<<<<<<< HEAD
 import { UserProvider } from './context/userContext.jsx';
-=======
-import {UserProvider} from "./context/userContext.jsx";
->>>>>>> 54868b6aa1f4341c8d250dcb96b473ec20f07add
 import {Toaster} from "react-hot-toast"
 
 
