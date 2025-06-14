@@ -16,7 +16,7 @@ export const useUserAuth =() =>{
 
         const fetchUserInfo = async () =>{
             try{
-                const response =- await axiosInstance.get(API_PATHS.Auth.GET_USER_INFO);
+                const response = await axiosInstance.get(API_PATHS.Auth.GET_USER_INFO);
 
                 if(isMounted && response.data ){
                     updateUser(response.data);
@@ -25,7 +25,7 @@ export const useUserAuth =() =>{
                 console.error("FAILED TO FETCH USER INFO", error);
                 if(isMounted){
                     clearUser();
-                    navigate("./login")
+                    navigate("/login")
                 }
             }
         };
