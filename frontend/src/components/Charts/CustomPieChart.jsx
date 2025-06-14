@@ -41,7 +41,7 @@ export const CustomPieChart=({data, label, totalAmount, colors, showTextAnchor,}
                     fill="#333"
                     fontSize="16px"
                 >
-                    <tspan x="50%" dy={-50} fontSize="14px" fill="#666" fontWeight="500">
+                    <tspan x="50%" dy={-35} fontSize="14px" fill="#666" fontWeight="500">
                     {label}
                     </tspan>
                     <tspan x="50%" dy="1.2em" fontSize="24px" fontWeight="600" fill="#111">
