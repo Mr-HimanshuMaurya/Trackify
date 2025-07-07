@@ -136,5 +136,5 @@ export default function Signup() {
         </form>
       </div>
     </AuthLayout>
-  )
+  );
 };
