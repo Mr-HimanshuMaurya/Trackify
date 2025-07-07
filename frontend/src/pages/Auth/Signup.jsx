@@ -15,6 +15,7 @@ export default function Signup() {
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [loading, setLoading] = useState(false)
 
   const {updateUser}= useContext(UserContext);
 
@@ -46,8 +47,10 @@ export default function Signup() {
     //Signup API Call
     try{
 
-      //Upload image if present
+      setLoading(true);
 
+      //Upload image if present
+      
       if(profilePic){
         const imgUploadRes = await uploadImage(profilePic);
         profileImageUrl = imgUploadRes.imageUrl || "";
@@ -64,6 +67,7 @@ export default function Signup() {
       if(token){
         localStorage.setItem("token", token);
         updateUser(user);
+        setLoading(false)
         navigate("/dashboard");
       }
     }catch(error){
@@ -72,6 +76,7 @@ export default function Signup() {
       }else{
         setError("Something went wrong. Please try again");
       }
+      setLoading(false);
     }
   };
 
@@ -118,8 +123,8 @@ export default function Signup() {
 
           {error && <p className='text-red-500 text-xs pb-2.5'>{error}</p>}
           
-                    <button type='submit' className='btn-primary'>
-                      SIGN UP
+                    <button type='submit' className='btn-primary' disabled={loading}>
+                      {loading ? "Logging in..." : "SIGN UP"}
                     </button>
           
                     <p className='text-[13px] text-slate-800 mt-3'>

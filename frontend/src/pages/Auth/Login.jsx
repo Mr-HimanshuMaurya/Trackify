@@ -11,6 +11,7 @@ export default function Login() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState(null);
+  const [loading, setLoading] = useState(false)
 
   const { updateUser } = useContext(UserContext);
 
@@ -34,6 +35,7 @@ export default function Login() {
 
     // Login API Call
     try {
+      setLoading(true);
       const response = await axiosInstance.post(API_PATHS.Auth.LOGIN, {
         email,
         password,
@@ -47,6 +49,7 @@ export default function Login() {
       if (token && user) {
         localStorage.setItem('token', token);
         updateUser(user);
+        setLoading(false)
         navigate('/dashboard');
       } else {
         setError('Invalid response from server. Please try again.');
@@ -60,6 +63,7 @@ export default function Login() {
       } else {
         setError('Something went wrong. Please try again.');
       }
+      setLoading(false);
     }
   };
 
@@ -92,8 +96,8 @@ export default function Login() {
             <p className="text-red-500 text-xs pb-2.5">{error}</p>
           )}
 
-          <button type="submit" className="btn-primary">
-            LOGIN
+          <button type="submit" className="btn-primary" disabled={loading}>
+            {loading ? "Logging in..." : "LOGIN"}
           </button>
 
           <p className="text-[13px] text-slate-800 mt-3">
