@@ -110,7 +110,7 @@ export default function Signup() {
           type="text"
           />
 
-          <div className='col-span-2'>  
+          <div className='col-span-1 md:col-span-2'>  
            <Input
            value={password}
            onChange={({target})=> setPassword(target.value)}
