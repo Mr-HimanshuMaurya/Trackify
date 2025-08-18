@@ -7,7 +7,7 @@ const uploadImage = async (imageFile) => {
     formData.append('image', imageFile);
 
     try{
-        const response = await axiosInstance.post(API_PATHS.IMAGE.UPLOAD_IMAGE, formData,{
+        const response = await axiosInstance.post("http://localhost:8000/api/auth/upload-image", formData,{
             headers:{
                 'Content-Type':'multipart/form-data', //Set header for file Upload
             },
