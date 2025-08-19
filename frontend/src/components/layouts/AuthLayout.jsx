@@ -1,5 +1,5 @@
 import React from 'react';
-import LoginImage from "../../assets/images/LoginImage.png";
+import LoginImage from "../../assets/images/Auth.png";
 import {LuTrendingUpDown} from "react-icons/lu";
 
 
@@ -10,7 +10,7 @@ const AuthLayout = ({children}) => {
   return (
     <div className='flex'>
         <div className='w-screen h-screen md:w-[60vw] px-12 pt-8 pb-12'>
-            <h2 className='text-xl font-semibold text-black'>Trackify</h2>
+            <h2 className='text-xl font-bold text-black italic'><span className='text-5xl font-bold italic'>T</span>RACKIFY</h2>
             {children}
         </div>
 
@@ -22,8 +22,8 @@ const AuthLayout = ({children}) => {
           <div className='grid grid-cols-1 z-20'>
             <StatsInfoCard 
             icon={<LuTrendingUpDown/>}
-            label= "Track Your Income & Expenses"
-            value="430,000"
+            label= "Track Your all funds, savings and investment "
+            value="30,000"
             color="bg-primary"
             />
           </div>
