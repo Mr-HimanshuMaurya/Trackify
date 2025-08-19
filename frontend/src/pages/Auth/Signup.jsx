@@ -92,13 +92,10 @@ export default function Signup() {
 
         <form onSubmit={handleSignUp}>
 
-<<<<<<< HEAD
           
           {/* For Profile Photo */}
         {/* <ProfilePhotoSelector image={profilePic} setImage={setProfilePic}/> */}
-=======
 {/*         <ProfilePhotoSelector image={profilePic} setImage={setProfilePic}/> */}
->>>>>>> a84126d921086b8aabb995a989e6b410ea62f1dc
 
           <div className='grid grid-cols-1 md:grid-cols-2 gap-4'>
             <Input 
