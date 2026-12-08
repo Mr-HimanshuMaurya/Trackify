@@ -12,24 +12,24 @@ export default function FinanceOverview({totalBalance, totalIncome, totalExpense
     ];
  
     return (
-    <div className='card'>
-        <div className='flex items-center justify-between'>
-            <h5 className='text-lg'>Financial Overview</h5>
+      <div className="card">
+        <div className="flex items-center justify-between">
+          <h5 className="text-lg">Financial Overview</h5>
         </div>
 
-        {(totalBalance === 0 || totalIncome === 0 || totalExpense === 0) ? (
-            <p className="text-sm text-gray-500 mt-4">Please add Expense & Income for Financial Overview</p>
-            ) : (
-
-        <CustomPieChart
-        data={balanceData}
-        label="Total Balance"
-        totalAmount={`🪙${totalBalance}`}
-        colors = {COLORS}
-        showTextAnchor
-        />
-
+        {totalBalance === 0 || totalIncome === 0 || totalExpense === 0 ? (
+          <p className="text-sm text-gray-500 mt-4">
+            Please add Expense & Income for Financial Overview
+          </p>
+        ) : (
+          <CustomPieChart
+            data={balanceData}
+            label="Total Balance"
+            totalAmount={`₹${totalBalance}`}
+            colors={COLORS}
+            showTextAnchor
+          />
         )}
-    </div>
-  )
+      </div>
+    );
 }
